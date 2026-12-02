@@ -47,6 +47,7 @@ Base Object Swapper
 Fuz Ro D-oh - Silent Voice
 To Your Face SE - AE - VR
 Face Discoloration Fix
+MCM Memory - Settings Backup and Restore - Rhiven
 MCM Helper
 MCM Recorder
 MCM Recorder - FR
@@ -272,14 +273,16 @@ TrueHUD - HUD Additions
 TrueHUD - HUD Additions Boss Ini Tweaks
 Curated Bosses for True HUD
 Better Container Controls for SkyUI
-iWant Widgets
-iWant Status Bars
+iWant Widgets - DECOCHE UPDATED
+iWant Widgets - Rhiven
+iWant Status Bars - DECOCHE UPDATED
 SSIRT v4.1
 Name Those Ash Piles
 Use Or Take SKSE
 Read Or Take SKSE
 Disable Numpad
 Regional Save Names
+iWant Status Bars - Rhiven
 Notification Filter - Remove unwanted notifications
 Skyrim Character Sheet
 Dear Diary Dark Mode (warm text)
@@ -335,8 +338,8 @@ Knotwork - Dear Diary Patch
 Knotwork Penitus Occulatus Consistency Patch
 Follower Panel
 Modex - A Mod Explorer Menu (AddItemMenu) - DECOCHE
-Modex - A Mod Explorer Menu (AddItemMenu) 3.0.2 - Rhiven - DECOCHE
-Modex - 3.0.2 Patch - Rhiven - DECOCHE
+Modex - A Mod Explorer Menu (AddItemMenu) 3.0.2 - Rhiven
+Modex - 3.0.2 Patch - Rhiven
 Immersive Illusion Spells - B.O.O.B.I.E.S support file
 Oxygen Meter 2 - DDDM Patch
 STB Active Effects
@@ -1330,7 +1333,22 @@ Elf Stalhrim Bikini Armor - CBBE 3BA - Rhiven FR
 Dark Dreams - Rhiven
 Dark Dreams - Rhiven FR
 Dark Dreams 3BA BodySlide - Rhiven
+[immyneedscake] RyanReos Bladedancer Mercenary - Rhiven
+[immyneedscake] RyanReos Bladedancer Mercenary - Rhiven FR
+(SDZ21) Scarlett's Secret Lingerie - UBE Textures - Rhiven
+(SDZ21) Scarletts Secret Lingerie 3BA - Rhiven
+[BAKU]FD Succubus Misstress 3BA - Rhiven
+[BAKU]TFD Inspecter 3BA - Rhiven
+[BAKU]VDF Evil Maid 3BA - Rhiven
+[Christine] Dragon Priestess Remastered - Rhiven
+[Christine] High Priestess Bikini - Rhiven
+[Christine] Sexy Sorceress 2 - Rhiven
+[TalesOfStar] Delicate Dress - 3BA SMP - Rhiven
+Robton - Pearl Panties - CBBE SE by Daymarr - Rhiven
 Misc High Heels Stilettos Eins - SSE CBBE - Rhiven
+Heels on platform and stockings 3BA - Rhiven
+Xuwu-Diamond Navel Piercing 4K SMP 3BA - Rhiven
+Eleanor Personal Boots Collection - Rhiven
 [16 - Weapons]
 Creation Club Base Content - Items Rebalanced
 Creation Club Base Content - Items Rebalanced - FR
@@ -1932,6 +1950,7 @@ Dynamic Feminine Female Modesty Animations OAR - DISTR
 Dynamic Female Modesty KID
 MistySkye NoModesty
 Advanced Nudity Detection KID Files Community All-In-One (Jan 25, 2025)
+Eleanor Advanced Nudity Detection KID - Rhiven
 OSL Aroused and Advanced Nudity Detection Armor Patch - Keyword Item Distributor
 Eleanor Modesty KID - Rhiven
 [24 - Animations]
@@ -2079,7 +2098,8 @@ Gulan0 Walk Run Sprint OAR Settings - Rhiven
 True Directional Movement - Modernized Third Person Gameplay
 True Directional Movement - Modernized Third Person Gameplay - FR
 Cinematic Conversation Camera - DECOCHE UPDATED
-Cinematic Conversation Camera 1.5.0 - Rhiven
+Cinematic Conversation Camera 1.5.0 - Rhiven - DECOCHE UPDATED
+Cinematic Conversation Camera - Rhiven
 SmoothCam
 Sepia - Smoothcam preset
 SmoothCam - Intimate
@@ -2518,6 +2538,7 @@ Lea Florence racemenu preset - Rhiven
 Alina RaceMenu Preset - Rhiven
 Greek Goddess - Racemenu Preset - Rhiven
 RaceMenu Presets - NEFARAM Community - Rhiven
+Eleanor Preset - Rhiven
 [34 - Sexlab Frameworks]
 SexLab Framework
 SLGP
@@ -2539,6 +2560,7 @@ SL smooth expressions
 SLSF Reloaded - DECOCHE UPDATED
 SLSF Reloaded 4.1.1 - DECOCHE UPDATED
 SLSF Reloaded 4.1.2 - Rhiven
+SLSF Reloaded 4.1.2 - Rhiven FR
 Amputator Framework Tweaked
 Patched SE SL TOOLS Updated
 Simple Slavery Plus Plus
@@ -2572,6 +2594,7 @@ Devious Devices - KID Keyword Patches
 NoModesty DD
 Devious_Survival_Compatibility_Tweaks
 SL Widgets
+SL Widgets - Rhiven
 SMP-Fixes - for - FSMP 3.0.0-Beta
 [Predator] SMP Head
 scrollwheelfix
@@ -2597,6 +2620,7 @@ Devious Lore SE
 Devious Lore SE - FR
 Radiant Prostitution
 Radiant Prostitution - FR
+Rhiven - Radiant Prostitution Fix
 SexLab Solutions
 SexLab Solutions - FR
 Sexlab Confabulation SE
@@ -2681,10 +2705,17 @@ Acheron - Diary of Mine Extension
 YameteKudasai - DECOCHE vs Naked Defeat
 SMUTbooks_SE
 SMUTbooks_SE - FR
-Naked Defeat - Rhiven
-Naked Defeat 6-51 Patch - Rhiven - DECOCHE UPDATED
-Naked Defeat 6-52 Patch - Rhiven
-Naked Defeat 6-52 Patch - Rhiven FR
+Naked Defeat - Rhiven - DECOCHE UPDATED
+Naked Defeat 6-52 Patch - Rhiven - DECOCHE UPDATED
+Naked Defeat 6-52 Patch - Rhiven FR - DECOCHE UPDATED
+Naked Defeat 6.53 Patch - Rhiven - DECOCHE UPDATED
+Naked Defeat 6.53 Patch - Rhiven FR - DECOCHE UPDATED
+Naked Defeat 7-00 - FULL - (AE + SE) - Rhiven - DECOCHE FUSIONNE
+Naked Defeat 7-00 - Hotfix 1 - (AE + SE) - Rhiven - DECOCHE FUSIONNE
+Naked Defeat 7-00 + Hotfix 1 - (AE + SE) - Rhiven FUSION
+Naked Defeat 7-00 + Hotfix 1 - (AE + SE) - Rhiven FUSION FR
+Naked Defeat - EXTRA - ConfigINIs
+Naked Defeat - EXTRA - Profile JSONs for V6.53 and later - Rhiven OPTIONNEL COIFFURES - DECOCHE
 Naked Defeat - Rhiven Fix
 Naked Defeat - EXTRA - Acheron Bridge (SE) - Rhiven
 Naked Defeat - EXTRA - OAR Crawl Animations V2 - Rhiven
@@ -2769,7 +2800,6 @@ Easter Eggs - FR
 AVO Patches
 0572 Patches
 Animal Mansion Reborn BodySlide - Rhiven
-Bodyslide Output - Eleanor
 NEFARAM Bodyslide Output
 NEFARAM Patches
 NEFARAM Patches - FR
@@ -2791,8 +2821,8 @@ Auto Resolution
 Enable for MORE skimpy clothes distribution
 Texture Downscaler - DECOCHE
 Cached Recursive Directory Walk - A ACTIVER EN FIN DE CUSTOMISATION
-Skyrim Performance Solution (SPS) 1.0.68 - Rhiven DECOCHE UPDATED
-Skyrim Performance Solution (SPS) - Rhiven
+Skyrim Performance Solution (SPS) - Rhiven - DECOCHE UPDATED
+Skyrim Performance Solution (SPS) 1.0.74 - Rhiven
 Skyrim Performance Solution (SPS) INI - Rhiven
 Disable skimpy clothes on NPCs (but you can still craft them) - DECOCHE
 Enable for Widescreen support - DECOCHE
@@ -2826,19 +2856,17 @@ Lakeview Manor - As It Should Be - FR - Rhiven
 [41 - Fertility System]
 Fertility Adventures Redux - Rhiven
 Fertility Adventures Redux - Rhiven FR
-Beeing Female NG - Rhiven - DECOCHE UPDATED
-Beeing Female NG 3.6.8 - Rhiven
+Beeing Female NG 3.6.8 - Rhiven - DECOCHE UPDATED
+Beeing Female NG - Rhiven
 BeeingFemale NG HUD Re Alignment Patch V1.0.1 - Rhiven
 Labor Animations - OAR - Rhiven
 [42 - Added Mods SFW]
 SkyPatcher - AE - Rhiven
 Object Impact Framework (OIF) - Rhiven
 Next-Gen Decapitations - Rhiven
-Outfit Gallery - Visual Outfit Manager - Rhiven OPTIONNEL
-Tailor - An Outfit and Wig Manager - Rhiven
-FLICK - Fuzz's Legally Intelligible Core Kit - Rhiven - DECOCHE
-Menu Studio - Rhiven - DECOCHE
-Fitting Room - Rhiven - DECOCHE
+Outfit Gallery - Visual Outfit Manager 2.2.9 - Rhiven - DECOCHE UPDATED
+Outfit Gallery - Visual Outfit Manager - Rhiven
+Outfit Gallery - Visual Outfit Manager - Rhiven FR
 Phoenix Katana - Rhiven
 Phoenix Katana Eleanor - Rhiven
 Simple Inn Bath - Rhiven
@@ -2847,9 +2875,13 @@ Xtended Stay - Rhiven
 Xtended Stay - Rhiven - FR
 Regional Outfitters - Stalls of Skyrim - Rhiven
 Dino's Easy Quest Fix - Rhiven
-Item Vault - Plugin Explorer - Rhiven - DECOCHE UPDATED
-Item Vault - Plugin Explorer 1.6.1 - Rhiven
 Unread Books Glow SSE - Rhiven
+Unread Books Glow SSE - Rhiven FR
+Walk Speed Tuner - Rhiven
+Quick Audio Sliders - Rhiven
+Sure of Stealing Expanded - Rhiven
+Sure of Stealing - Immersive Interactions Patch - Rhiven
+Lockpick Eleanor - Rhiven
 [43 - PRISON PAMA SYSTEM]
 Next-Gen Decapitations - Sovngarde INI - Rhiven
 PamaDeadlyFurniture_V3.4.5_SE_AE (Revision2) - Rhiven
@@ -2872,6 +2904,7 @@ PA_Extension_BadEndsRevived_Solitude_V1.8.0_SE_AE (Revision2) - Rhiven FR
 PAMA - NEFARAM ZaZ Ankle Chains Patch - Rhiven
 OrkishBountyHunters_V0.4_SE_AE - Rhiven
 OrkishBountyHunters_V0.4_SE_AE - Rhiven FR
+PamaDDAddon - Rhiven - TEST
 Nefaram - PAMA Patch
 [44 - Architecture NSFW]
 New Statue of Shalidor SE 1A - Rhiven
@@ -2892,11 +2925,16 @@ New Statue of Meridia 1.1. Dirty SE - Rhiven
 New Shrine of Azura 2.0 V1 SE - Rhiven
 New Shrine of Azura No Snow Shaders - Rhiven
 [45 - Added Mods NSFW]
-Sexlab Approach Redux - Rhiven
-Sexlab Approach Redux - Rhiven FR
-Unethical Alchemy - Rhiven
-Unethical Alchemy - Rhiven FR
-Unethical Alchemy - Rhiven Fix
+SL Simple Light -Rhiven
+Sexlab Approach Redux - Rhiven - DECOCHE
+Sexlab Approach Redux - Rhiven FR - DECOCHE
+Unethical Alchemy - Rhiven - DECOCHE
+Unethical Alchemy - Rhiven FR - DECOCHE
+Unethical Alchemy - Rhiven Fix - DECOCHE
+SexLab Aroused Creatures SE v04.18 - Rhiven
+SexLab Aroused Creatures SE v04.18 - Rhiven FR
+Unethical Enchanting - Rhiven
+Unethical Enchanting - Rhiven FR
 Devious Carriages Redux - Rhiven
 Devious Carriages Redux - Rhiven FR
 DeviousCarriages Redux CFTO Patch - Rhiven
@@ -2926,11 +2964,19 @@ TDF SexLab Aroused Rape - Rhiven
 TDF SexLab Aroused Rape - Rhiven FR
 SL Dangerous Nights SE - Rhiven
 SL Dangerous Nights SE - Rhiven - FR
-Enslaved by the Thalmor - Rhiven
-Enslaved by the Thalmor - Rhiven FR
+Enslaved by the Thalmor - Rhiven - DECOCHE
+Enslaved by the Thalmor - Rhiven FR - DECOCHE
 Ebonitium SE - Rhiven (don't need esp) - Rhiven
 Devious Brothels - Rhiven
 Devious Brothels - Rhiven - FR
+OStrands - Procedural Fluid for OStim Standalone - Rhiven
+OStrands Creatures 0.8.0.1 - Rhiven
+Squirt FX - Real 3D Fluid for OStim and SexLab - Rhiven
+Estrus Unified - Rhiven - DECOCHE UPDATED
+Estrus Unified - Rhiven FR - DECOCHE UPDATED
+Estrus Unified 1.5 - Rhiven
+Estrus Unified 1.5 - Rhiven FR
+SexLab Expression Director (SLED) - Rhiven
 [46 - UI - Rhiven]
 Splash Screen - Rhiven
 Modern Wait Menu - Rhiven
@@ -2951,16 +2997,17 @@ TrueHUD Settings - Rhiven
 Compare Equipment NG Settings - Rhiven
 Oxygen Meter 2 Settings - Rhiven
 Casting Bar Settings - Rhiven
-Needs Widget AIO 2.6 - Rhiven - DECOCHE UPDATED
-Needs Widget AIO - Rhiven
+Needs Widget AIO - Rhiven - DECOCHE UPDATED
+Needs Widget - AIO 3.0 - Rhiven
 Needs Widget AIO - NSFW Mod's Icons - Rhiven - DECOCHE
 [47 - OVERWRITES]
 PAMA - Falkreath LAND - Rhiven Fix - DESACTIVE
+Bodyslide Output
+Bodyslide Output - Eleanor
 Creation Kit Output
 PCA Output
 xEdit Output
 Synthesis Output
-Bodyslide Output
 xLODGen Resource - SSE Terrain Tamriel - DECOCHE
 xLodGen Output
 TexGen Output
@@ -2970,6 +3017,7 @@ SKSE Output
 Bruma - All Fixes for Custom LODs - Seasons
 Naked Defeat - Synthesis Fix - Rhiven
 xTranslator Output - Rhiven
+Rhiven - Papyrus Compile Sources - developper
 [48 - FWMF Maps - Rhiven]
 Flat World Map Framework Lite - Rhiven
 Skyrim Paper Map by Caro Tuts for FWMF - Rhiven
