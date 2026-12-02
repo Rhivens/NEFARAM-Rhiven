@@ -1,4 +1,4 @@
-# NEFARAM Rhiven Modded — MO2 Right Panel / Plugins (Dernière mise à jour le 09-11-2026 à 16h43)
+# NEFARAM Rhiven Modded — MO2 Right Panel / Plugins (Dernière mise à jour le 02-12-2026 à 8h51)
 
 Current customized plugin load order for the Rhiven setup.
 
@@ -182,6 +182,7 @@ PamaPrisonAlternative.esm
 ModernWaitMenu.esl
 PerkEntryPointExtender.esl
 DynDOLOD.esm
+NewmillerDonMichHeels.esl
 Deep Chanterelle.esp
 ChanterelleENBPatch.esl
 iWant Status Bars.esp
@@ -1928,8 +1929,23 @@ MuElfStahlrimBikiniArmor.esp
 [COCO] Luscious Lady.esp
 [COCO] CaressofVenus.esp
 Dark Dreams.esp
+[immyneedscake] RyanReos BladeDancer Mercenary.esp
+(SDZ21) Scarlett's Secret Lingerie.esp
+[BAKU]FD Succubus Misstres.esp
+[BAKU]TFD Inspecter.esp
+[BAKU]VDF Evil Maid.esp
+[Christine] Dragon Priestess.esp
+[Christine] High Priestess Bikini.esp
+[Christine] Sexy Sorceress 2.esp
+[TalesOfStar]DelicateOutfit.esp
+Pearlpanties.esp
 MiscHeelsEins_CBBE.esp
 [Predator] MME Harness.esp
+[Xuwu]DiamondNavelPiercing.esp
+RHI_EleanorBootsCosplay.esp
+RHI_EleanorBootsCOCO.esp
+RHI_EleanorBootsMagecore.esp
+RHI_EleanorBootsDD.esp
 Next-Gen Decapitations.esp
 Phoenix_Katana_.esp
 Rhiven_Eleanor_Katana.esp
@@ -1965,9 +1981,8 @@ Regional Outfitters - Capital Windhelm.esp
 Regional Outfitters - AI Overhaul.esp
 Regional Outfitters - Obscures College of Winterhold.esp
 Simple Offence Suppression MCM.esp
-SexLab Approach.esp
-unethicalalchemy.esp
-Unethical Alchemy - Rhiven Fix.esp
+SexLab Aroused Creatures.esp
+unethicalenchanting.esp
 DeviousCarriages.esp
 DeviousCarriages Redux CFTO Patch.esp
 PamaSovngardeAftermath.esp
@@ -1977,6 +1992,7 @@ PrisonAlternative_Executions_WindHelm.esp
 PrisonAlternative_Executions_Riften.esp
 PrisonAlternative_Executions_Solitude.esp
 OrkishBountyHunters.esp
+PADDFurnitureAddon.esp
 Missives.esp
 SL Dirty Deeds Missives.esp
 SL Dirty Deeds Missives - 1.4.2 - Race Edits.esp
@@ -1991,13 +2007,16 @@ watch your step.esp
 Private Needs - Orgasm.esp
 TDF Aroused Rape.esp
 SexLabDangerousNights2.esp
-EnslavedByThalmor.esp
 Devious Brothels.esp
+EstrusUnified.esp
+SexLabExpressionDirector_Keywords.esp
+SexLabExpressionDirector.esp
 UntarnishedUI_Subtitle.esp
 KVSeranaLustOfAMother.esp
 DinosEasyQuestFix.esp
 UnreadBooksGlow.esp
-Tailor.esp
+Sure of Stealing - Immersive Interactions Patch.esp
+RHI_EleanorLockpick.esp
 Nefaram - PAMA Patch.esp
 Synthesis_0.esp
 Synthesis_1.esp
