@@ -1,5 +1,90 @@
 # Changelog
 
+> Retrospective maintenance entries from 10 November 2026 onward. Dates reflect recorded interventions or documentation; unconfirmed changes are explicitly marked. Earlier history is preserved below. Existing project version 1.1 is retained; no new release number is assigned here.
+
+## 2026-12-12 — Maintenance indépendante (en cours)
+
+### Validé techniquement / en jeu selon indication
+
+- TNTR / OMNOMS : correctif local `TNTR FHU Fix - Rhiven`, fondé sur la source OMNOMS de `BakaTrapMimic`. Neuf valeurs ajustées, logique OMNOMS conservée ; compilation sans erreur ni avertissement, priorité MO2 vérifiée et test fonctionnel réussi dans BakaTrapZone. [Détail du commit](https://github.com/Rhivens/NEFARAM-Rhiven/commit/d1eb6e805082abdec8bed852d7035b5bbcf92984).
+- TNTR 0.74 : diagnostic d'une anomalie de propriétés Idle persistées dans la sauvegarde Eleanor malgré des VMAD renseignés. Nouvelle partie jetable non affectée ; essai local sur une référence réussi, pas de réparation globale démontrée. [Diagnostic](https://github.com/Rhivens/NEFARAM-Rhiven/commit/4118e8cf7d2da3c2e595b0b8004851599bf39060).
+- Baka Motion Data Pack 1.76 → 2.0, patch Animation Motion Revolution sélectionné. Comparaison SHA256 hors meta.ini : 385 → 559 fichiers, 174 ajouts, 7 modifications, 0 suppression, 378 identiques ; ESP inchangé. Aucun conflit MO2 gauche ou plugin droit signalé. Pandora : 40 524 animations en 10,24 s. Validation fonctionnelle en jeu à confirmer.
+- Estrus Unified 1.6 : version active confirmée ; morphs insuffisamment visibles selon les observations. Prévisualisation et contrôle après cycle à effectuer ; ne pas modifier la morphologie de référence pendant le diagnostic.
+
+### Surveillance / mises à jour non encore validées
+
+- JContainers 4.3.3.0 : six avertissements ponctuels concernant trois identifiants internes (0x24AE53, 0x24AE54, 0x24AE55), entre les sauvegardes 11 et 12 ; trois sauvegardes suivantes sans avertissement. 5 570 objets au chargement, 5 665 en fin de session. ReSaver++ : aucun résultat dans Script Instances et Change Forms pour ces identifiants. Script appelant inconnu. Surveillance console, logs Papyrus laissés désactivés ; aucun nettoyage.
+- Fill Her Up Baka Edition 2.11 → 2.20 : migration à confirmer (réinitialisation des acteurs FHU exigée par l'auteur, comparaison des scripts, traduction et test). Patch Crajjjj déjà intégré en 2.11 ; AudioUtil 0.9.30 / TTS 0.7.2 présents ; Baka Motion Data Pack 2.0 préparé. Ne pas considérer la 2.20 comme validée sans confirmation.
+- FlufyFox SLAL SE Human 3.6 → 3.6.2 et SE C 3.5 → 3.7 : versions candidates signalées ; aucune installation ni validation confirmée.
+- Orientation actée : Rhiven devient un modpack maintenu indépendamment de NEFARAM, dont il conserve l'héritage 17.3.8 et les patches nécessaires. Pas de migration automatique vers NEFARAM 18 / SexLab P+. Comparaison des fichiers, contrôle des dépendances, traductions, sorties générées et essais ciblés avant validation ; anciennes versions et sauvegardes conservées pour retour arrière.
+
+## 2026-12-11
+
+- Script Latency Fix NG déplacé dans le séparateur MO2 `03 - Fixes`.
+- Skyrim Performance Solution 1.0.74 actif avec INI Rhiven ; version 1.0.73 désactivée.
+- TNTR : poursuite du diagnostic des instances Papyrus et des propriétés Idle (voir 12 décembre). Pas de conclusion générale sur l'origine de l'anomalie.
+
+## 2026-12-10
+
+- NEFARAM 18 étudié comme référence externe : changement d'architecture vers SexLab P+ / SLBS et incompatibilité annoncée avec les sauvegardes 17.x. Pas de migration de la partie Eleanor.
+- SLIF volontairement non installé ; sons et morphs fonctionnels dans les systèmes déjà utilisés. Interfaces de compilation isolées pour TNTR, sans déploiement de PEX à ce stade.
+
+## 2026-12-09
+
+### Slap da Butt 2.2.0 — migration expérimentale
+
+- Préparation de la variante Main SL 2.2.0 ; retrait ciblé de l'ancien plugin sur une sauvegarde de test après simulation ReSaver++ ; aucune recommandation de nettoyage global. Migration ESP-FE déconseillée par l'auteur sur une partie existante.
+- Reconstruction de l'index MCM Unlocked (Ctrl+R), disparition des trois menus fantômes sans réinitialisation complète.
+- Contrôles SSEEdit : ButtSlap.esp, 25 records / 0 erreur ; ButtSlapTattoo.esp, 9 records / 0 erreur. Pandora intermédiaire : 40 390 animations.
+- Correctif SkyrimSouls 2.2.0 : modification ciblée du PEX par PapyrusAssembler, garde de menu avant le cooldown ; 10 fonctions contrôlées, validation statique réussie, validation fonctionnelle encore à confirmer. [Migration](https://github.com/Rhivens/NEFARAM-Rhiven/commit/0bbdcfd6746d2d4de386f95cfe1cc7df36e0e1a6) · [Correctif](https://github.com/Rhivens/NEFARAM-Rhiven/commit/ad1d8e598b2c97eb8770aaf4649a0b6900627e35).
+- Bibliothèque de développement Papyrus : 222 PSC recensés ; problème de séparateur décimal Windows identifié et contourné temporairement ; dépendances transitives restantes non résolues. Bibliothèque de développement non destinée à être active en jeu. [Retour d'expérience](https://github.com/Rhivens/NEFARAM-Rhiven/commit/5507330d60e53fc97989c1ad0debfbbac6320ed2).
+- Documentation : guide français The Trappings of Fate, partie 1.
+
+## 2026-12-07
+
+- Actualisation des fichiers INI dans le dépôt (commit `865cf04`).
+
+## 2026-12-06
+
+- Équipement Eleanor : correction NIF préparée pour l'anneau Ayleid, partition SBP_36_RING → SBP_34_FOREARMS, dans le module d'équipement personnalisé. Contrôles plugin et en jeu à confirmer.
+
+## 2026-12-02
+
+- Actualisation des exports MO2 gauche/droite et des listes de profil (modlist, plugins, load order). [Historique](https://github.com/Rhivens/NEFARAM-Rhiven/commit/a51f6be9396ce01f62f01c5e4da2d114c8c7c8d6).
+
+## 2026-11-27
+
+- Naked Defeat 7.00 : premiers tests de jeu confirmés par Rhiven avec humains et créatures, sans bug observé ; Eleanor niveau 11. Ne constitue pas une validation exhaustive de tous les scénarios Acheron.
+
+## 2026-11-26
+
+- Documentation Naked Defeat : archivage séparé du guide 6.52 ; clarification du caractère facultatif des anciens correctifs Rhiven et du contournement des coiffures JSON. [Historique](https://github.com/Rhivens/NEFARAM-Rhiven/commit/283695842eed4edf44afa4dec53a7bc1b7646164).
+
+## 2026-11-24
+
+- Naked Defeat 7.00 + Hotfix 1 : migration documentée, fusion EN et FR fondée sur les PEX hotfixés, anciennes versions désactivées. Papyrus Ini Manipulator requis ; configurations NakedConfig INI et migration des coiffures ; Crawl V2 retenu, Bowed désactivé.
+- Interface statique Acheron Bridge vérifiée et chargement de sauvegarde existante réussi ; validation en jeu alors en attente (voir 27 novembre). [Guide de migration](https://github.com/Rhivens/NEFARAM-Rhiven/commit/347ecec1946dd767d88505428f6741b789384a94).
+
+## 2026-11-17 — Nouvelle baseline de partie
+
+- Enslaved by the Thalmor, Unethical Alchemy et SexLab Approach désactivés ; remplacement ciblé prévu par Unethical SpellCraft 2.0.0, module Enchanting uniquement (présence dans l'export MO2 ultérieur sous Unethical Enchanting). Ancien correctif Alchemy désactivé.
+- Estrus Unified 1.3 intégré selon l'architecture fusionnée, sans réinstaller les modules historiques incompatibles. Documentation de référence Estrus et SLIF NG réorganisée ; Oninus Lactis NG étudié sans validation d'installation.
+- Synthesis : masters manquants constatés après les retraits, puis sortie régénérée ; Pandora : 40 149 animations en 12,03 s. 
+- Nouvelle partie lancée depuis NEFARAM_Start, Eleanor recréée, restauration MCM Memory depuis Eleanor_Start engagée. Les sauvegardes précédentes restent des points de retour.
+- Documentation FHU : procédure communautaire de dépannage des morphs persistants ; ne pas assimiler cette fiche à une réparation effectuée sur toutes les sauvegardes. [Roadmap historique](https://github.com/Rhivens/NEFARAM-Rhiven/commit/9c418f3b8cfd6c2a90de017788b4e26c6ff17797).
+
+## 2026-11-11
+
+- Radiant Prostitution — Rhiven Script Fix V0.1 : remplacement isolé de mf_handler.pex, sans ESP ; compilation Bethesda 0 erreur / 0 avertissement, premiers essais en jeu réussis. Cas initial restant à reproduire ; aucun lien causal établi avec les blocages de commandes étudiés séparément. [Fiche technique](https://github.com/Rhivens/NEFARAM-Rhiven/commit/cead49fc33fafa6cd5b753cec14a3c32f9334e17).
+
+## 2026-11-10 — NEFARAM-Rhiven 1.1 / Eleanor : PLAYTHROUGH READY / ACTIVE
+
+- Phases 6 (français), 7 (contrôles techniques) et 8 (création du personnage, configuration MCM, persistance après relance) déclarées terminées.
+- Partie définitive lancée depuis NEFARAM_Start ; arrivée d'Eleanor à Faillaise confirmée. Scénarios spécifiques à valider au cours du jeu.
+- Point de départ du suivi de maintenance en conditions réelles. [Validation de la phase 8](https://github.com/Rhivens/NEFARAM-Rhiven/commit/fa438ee1fa499ff005d017e51426389492d30b56).
+
+---
+
 ## 2026-10-26
 
 ### Animal Mansion Reborn 1.8 — technical integration finalized
