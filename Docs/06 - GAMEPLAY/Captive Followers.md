@@ -49,3 +49,7 @@ Les tests exploratoires sont arrêtés volontairement pour préserver la découv
 ## Règle de maintenance
 
 Pas de modification préventive supplémentaire sans anomalie concrète. Préserver les rapports SSEEdit et crash logs pour les diagnostics futurs. Éviter les spoilers dans la documentation.
+
+## Éclairage des cellules — 19 décembre 2026
+
+Le [patch de compatibilité Lux](../03%20-%20PATCHES%20FIXES/RHI_Nefaram_Lux_Compatibility_Patch.md) traite les conflits d’éclairage relevés pendant ce chantier. Sa validation dans SSEEdit porte sur les cellules. La validation du gameplay reste distincte.
