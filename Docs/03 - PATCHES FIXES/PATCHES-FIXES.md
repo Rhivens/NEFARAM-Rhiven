@@ -8,6 +8,8 @@ Elle n’a pas vocation à être un guide communautaire. Elle conserve les déta
 
 ---
 
+**Fiche associée** — [Compatibilité Lux, 148 cellules et exceptions de Lakeview Manor](RHI_Nefaram_Lux_Compatibility_Patch.md)
+
 ## 1. Archives de patches conservées dans ce dossier
 
 Les ZIP présents dans ce dossier sont les **copies atelier / sources de référence** des correctifs Rhiven.
