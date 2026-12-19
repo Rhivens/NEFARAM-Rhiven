@@ -32,3 +32,7 @@ Cette architecture est une décision de configuration, pas une validation du fon
 Le CTD JContainers constaté précédemment reste un incident isolé non attribué. Captive Player n’était pas encore intégré lors de cet incident.
 
 La validation finale sera progressive, au fil de l’aventure d’Eleanor. Aucun numéro de version de Captive Player ni résultat de test n’est renseigné avant vérification.
+
+## Éclairage des cellules — 19 décembre 2026
+
+Le [patch de compatibilité Lux](../03%20-%20PATCHES%20FIXES/RHI_Nefaram_Lux_Compatibility_Patch.md) traite les conflits d’éclairage relevés pendant ce chantier. Sa validation dans SSEEdit porte sur les cellules. La validation du gameplay reste distincte.
