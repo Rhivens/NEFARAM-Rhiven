@@ -1,4 +1,4 @@
-# NEFARAM Rhiven Modded — MO2 Right Panel / Plugins (Dernière mise à jour le 02-12-2026 à 8h51)
+# NEFARAM Rhiven Modded — MO2 Right Panel / Plugins (Dernière mise à jour le 20-12-2026 à 9h59)
 
 Current customized plugin load order for the Rhiven setup.
 
@@ -1882,6 +1882,7 @@ _NEFARAM_Bikini.esp
 _NEFARAM_PEGI16_InGamePatchCreator.esp
 _NEFARAM_PEGI16_DeviousFollower.esp
 _NEFARAM_StaticSkill.esp
+NEFARAM - StaticSkill Perks Fix - Rhiven.esp
 _NEFARAM_PEGI16_DevicesSale.esp
 _NEFARAM_____PEGI18_____.esp
 _NEFARAM_PEGI18_Babo.esp
@@ -1938,6 +1939,9 @@ Dark Dreams.esp
 [Christine] High Priestess Bikini.esp
 [Christine] Sexy Sorceress 2.esp
 [TalesOfStar]DelicateOutfit.esp
+[BAKU]DOAXVV Mermaid Flare.esp
+BlackWidow.esp
+H2135FantasySeries8.esp
 Pearlpanties.esp
 MiscHeelsEins_CBBE.esp
 [Predator] MME Harness.esp
@@ -1949,6 +1953,7 @@ RHI_EleanorBootsDD.esp
 Next-Gen Decapitations.esp
 Phoenix_Katana_.esp
 Rhiven_Eleanor_Katana.esp
+NEFARAM - Eleanor Custom Equipment - Rhiven.esp
 NewStatueOfShalidorMagicLights.esp
 Optional.DibellaStatuesFixes.esp
 MehrunesNoSnowShader.esp
@@ -1994,6 +1999,7 @@ PrisonAlternative_Executions_Solitude.esp
 OrkishBountyHunters.esp
 PADDFurnitureAddon.esp
 Missives.esp
+Missives - NEFARAM Fix - Rhiven.esp
 SL Dirty Deeds Missives.esp
 SL Dirty Deeds Missives - 1.4.2 - Race Edits.esp
 SL Dirty Deeds - Race Compatibility - Rhiven.esp
@@ -2004,10 +2010,17 @@ GR_MimicPlacer.esp
 TNTR-MimicsTextFix.esp
 O Skyrim Has Insane Traps.esp
 watch your step.esp
+ButtSlap.esp
+ButtSlapTattoo.esp
 Private Needs - Orgasm.esp
 TDF Aroused Rape.esp
 SexLabDangerousNights2.esp
 Devious Brothels.esp
+CaptiveFollowers.esp
+CaptiveFollowers-SkyrimSewers.esp
+RHI_CaptiveFollowers_Nefaram_Patch.esp
+CaptivePlayer.esp
+CampWhore.esp
 EstrusUnified.esp
 SexLabExpressionDirector_Keywords.esp
 SexLabExpressionDirector.esp
@@ -2028,10 +2041,9 @@ Naked Defeat - Synthesis Fix.esp
 _NEFARAM_____AFTERSynthesis_____.esp
 DynDOLOD.esp
 Occlusion.esp
+RHI_Nefaram_Lux_Compatibility_Patch.esp
 Water for ENB - Patch - FWMF for Fantasy Paper Maps.esp
 FWMF for Fantasy Paper Maps.esp
 MCM for FWMF.esp
 Lux patch for FWMF.esp
-```
-
 ```
