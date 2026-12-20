@@ -1,4 +1,4 @@
-# NEFARAM Rhiven Modded — MO2 Left Panel (dernière mise à jour le 02-12-2026 8h50)
+# NEFARAM Rhiven Modded — MO2 Left Panel (dernière mise à jour le 20-12-2026 9h58)
 
 Current customized MO2 left-pane snapshot.
 
